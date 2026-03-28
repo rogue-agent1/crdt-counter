@@ -1,5 +1,11 @@
 # crdt-counter
-CRDTs: G-Counter, PN-Counter, OR-Set. Zero dependencies.
+
+CRDT G-Counter and PN-Counter.""".
+
+Zero dependencies. Python 3.8+.
+
+## Usage
+
 ```bash
-python3 crdt_counter.py
+python3 crdt_counter.py --help
 ```
