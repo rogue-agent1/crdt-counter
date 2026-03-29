@@ -1,11 +1,9 @@
 # crdt-counter
 
-CRDT G-Counter and PN-Counter.""".
-
-Zero dependencies. Python 3.8+.
+CRDT G-Counter and PN-Counter. Single-file Python CLI, zero dependencies.
 
 ## Usage
 
 ```bash
-python3 crdt_counter.py --help
+python3 crdt_counter.py
 ```
